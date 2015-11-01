@@ -1,3 +1,3 @@
 Welcome to the meteor-tools wiki!
 
-[[images\meteor-tools.png]]
+!(images\meteor-tools.png)
